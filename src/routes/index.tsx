@@ -61,8 +61,6 @@ const gallery = [
   { image: chefImage, alt: "Chef japonês preparando atum fresco", className: "" },
   { image: temakiImage, alt: "Temaki artesanal com ovas e atum", className: "" },
   { image: combinadoImage, alt: "Combinado especial de sushi", className: "md:col-span-2" },
-  { image: interiorImage, alt: "Balcão intimista do Sakura Sushi", className: "" },
-  { image: heroImage, alt: "Seleção de niguiris preparados no balcão", className: "" },
 ];
 
 function BrandMark() {
