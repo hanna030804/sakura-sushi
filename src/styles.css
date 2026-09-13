@@ -19,6 +19,8 @@
  */
 
 @theme inline {
+  --font-sans: "Manrope", sans-serif;
+  --font-display: "Cormorant Garamond", serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -59,29 +61,39 @@
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-surface: var(--surface);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --radius: 0.25rem;
+  --background: oklch(0.12 0.008 65);
+  --foreground: oklch(0.94 0.015 85);
+  --card: oklch(0.17 0.01 65);
+  --card-foreground: oklch(0.94 0.015 85);
+  --popover: oklch(0.16 0.01 65);
+  --popover-foreground: oklch(0.94 0.015 85);
+  --primary: oklch(0.7 0.105 78);
+  --primary-foreground: oklch(0.13 0.01 65);
+  --secondary: oklch(0.2 0.012 65);
+  --secondary-foreground: oklch(0.94 0.015 85);
+  --muted: oklch(0.2 0.008 65);
+  --muted-foreground: oklch(0.68 0.018 75);
+  --accent: oklch(0.28 0.035 32);
+  --accent-foreground: oklch(0.94 0.015 85);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --border: oklch(0.3 0.012 70);
+  --input: oklch(0.3 0.012 70);
+  --ring: oklch(0.7 0.105 78);
+  --brand: oklch(0.73 0.105 78);
+  --brand-foreground: oklch(0.13 0.01 65);
+  --surface: oklch(0.155 0.009 65);
+  --whatsapp: oklch(0.68 0.18 150);
+  --whatsapp-foreground: oklch(0.99 0 0);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -140,5 +152,49 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    letter-spacing: 0;
+    scroll-behavior: smooth;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--brand) 35%, transparent);
+  }
+}
+
+@utility section-kicker {
+  color: var(--color-brand);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+@utility bg-hero-overlay {
+  background: linear-gradient(90deg, oklch(0.07 0.005 55 / 0.96) 0%, oklch(0.07 0.005 55 / 0.67) 43%, oklch(0.07 0.005 55 / 0.12) 78%), linear-gradient(0deg, oklch(0.07 0.005 55 / 0.7) 0%, transparent 52%);
+}
+
+@utility map-pattern {
+  background-color: oklch(0.18 0.008 75);
+  background-image: linear-gradient(30deg, transparent 24%, oklch(0.34 0.015 75 / 0.55) 25%, oklch(0.34 0.015 75 / 0.55) 27%, transparent 28%, transparent 72%, oklch(0.34 0.015 75 / 0.55) 73%, oklch(0.34 0.015 75 / 0.55) 75%, transparent 76%), linear-gradient(115deg, transparent 35%, oklch(0.29 0.018 75 / 0.7) 36%, oklch(0.29 0.018 75 / 0.7) 39%, transparent 40%);
+  background-size: 110px 90px, 160px 140px;
+}
+
+@utility bg-map-overlay {
+  background: radial-gradient(circle at 55% 44%, transparent 0 15%, oklch(0.12 0.008 65 / 0.3) 45%, oklch(0.12 0.008 65 / 0.72) 100%);
+}
+
+@utility shadow-brand {
+  box-shadow: 0 0 0 10px oklch(0.73 0.105 78 / 0.12), 0 16px 45px oklch(0.05 0 0 / 0.6);
+}
+
+@utility shadow-whatsapp {
+  box-shadow: 0 10px 35px oklch(0.05 0 0 / 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
   }
 }
