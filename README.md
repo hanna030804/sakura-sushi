@@ -4,10 +4,14 @@ Landing page de um restaurante japonês fictício, desenvolvida com auxílio de 
 
 O projeto apresenta uma experiência digital inspirada na gastronomia japonesa, combinando elementos visuais modernos, navegação intuitiva e design responsivo.
 
+## 🌐 Demonstração
+
+**[Acesse o Sakura Sushi](https://artful-sushi-experience.lovable.app)**
+
 ## ✨ Funcionalidades
 
 - **Página inicial:** apresentação do restaurante com destaque visual e chamada para reserva.
-- **Especialidades:** apresentação dos principais pratos do cardápio.
+- **Especialidades:** apresentação dos principais pratos do restaurante.
 - **Sobre nós:** seção dedicada à história e à identidade do restaurante.
 - **Galeria:** exposição visual de pratos e ambientes.
 - **Localização e horários:** informações para os clientes.
@@ -18,10 +22,6 @@ O projeto apresenta uma experiência digital inspirada na gastronomia japonesa, 
 
 - Lovable
 - Google Stitch
-
-## 🌐 Demonstração
-
-[Visualizar Sakura Sushi](https://artful-sushi-experience.lovable.app)
 
 ## 📌 Sobre o projeto
 
